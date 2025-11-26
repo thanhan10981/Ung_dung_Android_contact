@@ -28,11 +28,12 @@ fun AppNavigation() {
 
         // ----- Chi tiết -----
         composable(
-            "detail/{id}",
+            route = "detail/{id}",
             arguments = listOf(navArgument("id") { type = NavType.IntType })
-        ) {
-            val id = it.arguments!!.getInt("id")
-            DetailScreen(nav, id)
+        ) { backStackEntry ->
+            val id = backStackEntry.arguments?.getInt("id") ?: 0
+            DetailScreen(nav = nav, id = id)
         }
+
     }
 }

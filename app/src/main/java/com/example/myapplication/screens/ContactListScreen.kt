@@ -16,22 +16,15 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.example.myapplication.Contact
 import com.example.myapplication.sampleContacts
-import com.example.myapplication.util.makeCall
-import com.example.myapplication.util.sendSMS
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ContactListScreen(nav: NavController) {
-
     val context = LocalContext.current
 
     var search by remember { mutableStateOf("") }
-
     var name by remember { mutableStateOf("") }
     var phone by remember { mutableStateOf("") }
-
-    var selected by remember { mutableStateOf<Contact?>(null) }
-    var isEditing by remember { mutableStateOf(false) }
 
     // Lọc danh bạ
     val filtered = sampleContacts.filter {
@@ -54,15 +47,13 @@ fun ContactListScreen(nav: NavController) {
             )
         }
     ) { padding ->
-
         Column(
             Modifier
                 .fillMaxSize()
                 .padding(padding)
                 .padding(10.dp)
         ) {
-
-            // --- Ô tìm kiếm ---
+            // Ô tìm kiếm
             OutlinedTextField(
                 value = search,
                 onValueChange = { search = it },
@@ -72,16 +63,18 @@ fun ContactListScreen(nav: NavController) {
 
             Spacer(Modifier.height(12.dp))
 
-            // --- Danh sách ---
+            // Danh sách
             LazyColumn(modifier = Modifier.weight(1f)) {
                 items(filtered.size) { index ->
                     val contact = filtered[index]
-
                     Row(
                         Modifier
                             .fillMaxWidth()
                             .padding(12.dp)
-                            .clickable { selected = contact },
+                            .clickable {
+                                // 👉 chuyển sang DetailScreen
+                                nav.navigate("detail/${contact.id}")
+                            },
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
                         Text(contact.name, fontSize = 18.sp)
@@ -91,20 +84,20 @@ fun ContactListScreen(nav: NavController) {
                 }
             }
 
-
-            // --- Thêm liên hệ ---
+            // Thêm liên hệ
             OutlinedTextField(
                 value = name,
                 onValueChange = { name = it },
                 label = { Text("Tên liên hệ") },
                 modifier = Modifier.fillMaxWidth()
             )
-
             OutlinedTextField(
                 value = phone,
                 onValueChange = { phone = it },
                 label = { Text("Số điện thoại") },
-                modifier = Modifier.fillMaxWidth().padding(top = 8.dp)
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 8.dp)
             )
 
             Button(
@@ -119,99 +112,19 @@ fun ContactListScreen(nav: NavController) {
                         name = ""
                         phone = ""
                     } else {
-                        Toast.makeText(context, "Không được để trống!", Toast.LENGTH_SHORT).show()
+                        Toast.makeText(
+                            context,
+                            "Không được để trống!",
+                            Toast.LENGTH_SHORT
+                        ).show()
                     }
                 },
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(vertical = 10.dp)
-            ) { Text("Thêm liên hệ") }
+            ) {
+                Text("Thêm liên hệ")
+            }
         }
-    }
-
-
-    // --- Hộp thoại xem chi tiết ---
-    if (selected != null) {
-        AlertDialog(
-            onDismissRequest = { selected = null },
-            title = { Text("Chi tiết liên hệ") },
-            text = {
-                Column {
-                    Text("Tên: ${selected!!.name}")
-                    Text("Số: ${selected!!.phoneNumber}")
-                }
-            },
-            confirmButton = {
-                TextButton(onClick = { selected = null }) { Text("Đóng") }
-
-                TextButton(onClick = {
-                    makeCall(context, selected!!.phoneNumber)
-                }) { Text("Gọi") }
-
-                TextButton(onClick = {
-                    sendSMS(context, selected!!.phoneNumber, "Xin chào!")
-                }) { Text("SMS") }
-
-                TextButton(onClick = {
-                    isEditing = true
-                }) { Text("Sửa") }
-
-                TextButton(
-                    onClick = {
-                        sampleContacts.remove(selected)
-                        selected = null
-                    }
-                ) { Text("Xóa", color = MaterialTheme.colorScheme.error) }
-            }
-        )
-    }
-
-
-    // --- Hộp thoại SỬA liên hệ ---
-    if (isEditing && selected != null) {
-
-        var editName by remember { mutableStateOf(selected!!.name) }
-        var editPhone by remember { mutableStateOf(selected!!.phoneNumber) }
-
-        AlertDialog(
-            onDismissRequest = { isEditing = false },
-            title = { Text("Sửa liên hệ") },
-            text = {
-                Column {
-                    OutlinedTextField(
-                        value = editName,
-                        onValueChange = { editName = it },
-                        label = { Text("Tên") },
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    OutlinedTextField(
-                        value = editPhone,
-                        onValueChange = { editPhone = it },
-                        label = { Text("Số điện thoại") },
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                }
-            },
-            confirmButton = {
-                TextButton(onClick = {
-                    val index = sampleContacts.indexOfFirst { it.id == selected!!.id }
-                    if (index != -1) {
-                        sampleContacts[index] =
-                            sampleContacts[index].copy(
-                                name = editName,
-                                phoneNumber = editPhone
-                            )
-                    }
-                    isEditing = false
-                    selected = null
-                }) { Text("Lưu") }
-            },
-            dismissButton = {
-                TextButton(onClick = {
-                    isEditing = false
-                    selected = null
-                }) { Text("Hủy") }
-            }
-        )
     }
 }
