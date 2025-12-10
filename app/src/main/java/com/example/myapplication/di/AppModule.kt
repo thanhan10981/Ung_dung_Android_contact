@@ -1,6 +1,6 @@
-package com.morkath.contacts.di
+package com.example.myapplication.di
 
-import com.morkath.contacts.domain.model.Contact
+import com.example.myapplication.domain.model.Contact
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

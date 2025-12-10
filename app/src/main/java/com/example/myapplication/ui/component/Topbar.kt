@@ -1,2 +1,2 @@
-package com.morkath.contacts.ui.component
+package com.example.myapplication.ui.component
 

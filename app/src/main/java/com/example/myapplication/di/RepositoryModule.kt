@@ -1,15 +1,15 @@
-package com.morkath.contacts.di
+package com.example.myapplication.di
 
 import android.content.Context
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
-import com.morkath.contacts.data.local.database.dao.ContactDao
-import com.morkath.contacts.domain.repository.ContactRepository
-import com.morkath.contacts.data.repository.ContactRepositoryImpl
-import com.morkath.contacts.data.repository.DeviceContactDataSourceImpl
-import com.morkath.contacts.domain.repository.DeviceContactDataSource
+import com.example.myapplication.data.local.database.dao.ContactDao
+import com.example.myapplication.domain.repository.ContactRepository
+import com.example.myapplication.data.repository.ContactRepositoryImpl
+import com.example.myapplication.data.repository.DeviceContactDataSourceImpl
+import com.example.myapplication.domain.repository.DeviceContactDataSource
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Singleton
 

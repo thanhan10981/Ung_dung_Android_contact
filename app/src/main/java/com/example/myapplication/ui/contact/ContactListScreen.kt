@@ -1,4 +1,4 @@
-package com.morkath.contacts.ui.contact
+package com.example.myapplication.ui.contact
 
 import android.Manifest
 import android.content.pm.PackageManager
@@ -18,8 +18,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
-import com.morkath.contacts.ui.theme.ContactsTheme
-import com.morkath.contacts.ui.component.*
+import com.example.myapplication.ui.theme.ContactsTheme
+import com.example.myapplication.ui.component.*
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)

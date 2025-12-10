@@ -1,7 +1,7 @@
-package com.morkath.contacts.domain.usecase.contact
+package com.example.myapplication.domain.usecase.contact
 
-import com.morkath.contacts.domain.model.Contact
-import com.morkath.contacts.domain.repository.ContactRepository
+import com.example.myapplication.domain.model.Contact
+import com.example.myapplication.domain.repository.ContactRepository
 import javax.inject.Inject
 
 class UpdateContactUseCase @Inject constructor(private val repository: ContactRepository) {

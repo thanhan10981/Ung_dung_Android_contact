@@ -1,4 +1,4 @@
-package com.morkath.contacts.ui.contact
+package com.example.myapplication.ui.contact
 
 import android.app.Activity
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -61,8 +61,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.morkath.contacts.ui.theme.ContactsTheme
-import com.morkath.contacts.util.VoiceSearchUtil
+import com.example.myapplication.ui.theme.ContactsTheme
+import com.example.myapplication.util.VoiceSearchUtil
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

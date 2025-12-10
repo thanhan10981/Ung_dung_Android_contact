@@ -1,7 +1,7 @@
-package com.morkath.contacts.domain.usecase.device
+package com.example.myapplication.domain.usecase.device
 
-import com.morkath.contacts.domain.model.Contact
-import com.morkath.contacts.domain.repository.DeviceContactDataSource
+import com.example.myapplication.domain.model.Contact
+import com.example.myapplication.domain.repository.DeviceContactDataSource
 import javax.inject.Inject
 
 class GetDeviceContactsUseCase @Inject constructor(

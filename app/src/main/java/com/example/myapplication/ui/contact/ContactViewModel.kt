@@ -1,13 +1,13 @@
-package com.morkath.contacts.ui.contact
+package com.example.myapplication.ui.contact
 
 import android.app.Application
 import androidx.core.net.toUri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.morkath.contacts.domain.model.Contact
-import com.morkath.contacts.domain.usecase.contact.*
-import com.morkath.contacts.domain.usecase.device.*
-import com.morkath.contacts.util.ImageUtils
+import com.example.myapplication.domain.model.Contact
+import com.example.myapplication.domain.usecase.contact.*
+import com.example.myapplication.domain.usecase.device.*
+import com.example.myapplication.util.ImageUtils
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.*

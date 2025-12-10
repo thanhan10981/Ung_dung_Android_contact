@@ -1,6 +1,6 @@
-package com.morkath.contacts.domain.repository
+package com.example.myapplication.domain.repository
 
-import com.morkath.contacts.domain.model.Contact
+import com.example.myapplication.domain.model.Contact
 import kotlinx.coroutines.flow.Flow
 
 interface ContactRepository {

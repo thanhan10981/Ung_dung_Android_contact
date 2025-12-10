@@ -1,7 +1,7 @@
-package com.morkath.contacts.data.mapper
+package com.example.myapplication.data.mapper
 
-import com.morkath.contacts.data.local.database.entity.ContactEntity
-import com.morkath.contacts.domain.model.Contact
+import com.example.myapplication.data.local.database.entity.ContactEntity
+import com.example.myapplication.domain.model.Contact
 
 fun Contact.toEntity(): ContactEntity = ContactEntity(
     id = id,

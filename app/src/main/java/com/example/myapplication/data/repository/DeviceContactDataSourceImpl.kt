@@ -1,13 +1,13 @@
-package com.morkath.contacts.data.repository
+package com.example.myapplication.data.repository
 
 import android.content.Context
 import android.provider.ContactsContract
 import android.util.Log
-import com.morkath.contacts.data.local.database.dao.ContactDao
-import com.morkath.contacts.data.local.database.entity.ContactEntity
-import com.morkath.contacts.data.mapper.toEntity
-import com.morkath.contacts.domain.model.Contact
-import com.morkath.contacts.domain.repository.DeviceContactDataSource
+import com.example.myapplication.data.local.database.dao.ContactDao
+import com.example.myapplication.data.local.database.entity.ContactEntity
+import com.example.myapplication.data.mapper.toEntity
+import com.example.myapplication.domain.model.Contact
+import com.example.myapplication.domain.repository.DeviceContactDataSource
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

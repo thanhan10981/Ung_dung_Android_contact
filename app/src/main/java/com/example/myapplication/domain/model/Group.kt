@@ -1,4 +1,4 @@
-package com.morkath.contacts.domain.model
+package com.example.myapplication.domain.model
 
 data class Group(
     val id: Long,

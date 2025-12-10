@@ -1,4 +1,4 @@
-package com.morkath.contacts.route
+package com.example.myapplication.route
 
 sealed class Routes(val route: String) {
     object ContactList : Routes("contact_list")

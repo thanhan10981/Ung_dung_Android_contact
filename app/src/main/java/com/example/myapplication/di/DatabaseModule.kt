@@ -1,4 +1,4 @@
-package com.morkath.contacts.di
+package com.example.myapplication.di
 
 import android.content.Context
 import androidx.room.Room
@@ -8,8 +8,8 @@ import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
 import javax.inject.Singleton
-import com.morkath.contacts.data.local.database.AppDatabase
-import com.morkath.contacts.data.local.database.dao.ContactDao
+import com.example.myapplication.data.local.database.AppDatabase
+import com.example.myapplication.data.local.database.dao.ContactDao
 
 @Module // Đánh dấu lớp này là một module của Dagger Hilt
 @InstallIn(SingletonComponent::class) // Tạo một instance duy nhất trong toàn bộ ứng dụng

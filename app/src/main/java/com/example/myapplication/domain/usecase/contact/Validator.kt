@@ -1,4 +1,4 @@
-package com.morkath.contacts.domain.usecase.contact
+package com.example.myapplication.domain.usecase.contact
 
 import javax.inject.Inject
 

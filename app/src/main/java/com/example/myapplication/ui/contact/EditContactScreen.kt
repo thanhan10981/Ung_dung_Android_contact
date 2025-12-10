@@ -1,4 +1,4 @@
-package com.morkath.contacts.ui.contact
+package com.example.myapplication.ui.contact
 
 import android.content.Context
 import android.content.Intent
@@ -27,8 +27,8 @@ import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.PhoneIphone
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.morkath.contacts.ui.theme.ContactsTheme
-import com.morkath.contacts.domain.model.Contact
+import com.example.myapplication.ui.theme.ContactsTheme
+import com.example.myapplication.domain.model.Contact
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.filled.Person

@@ -1,4 +1,4 @@
-package com.morkath.contacts.data.local.database.entity
+package com.example.myapplication.data.local.database.entity
 
 import androidx.room.ColumnInfo
 import androidx.room.Entity

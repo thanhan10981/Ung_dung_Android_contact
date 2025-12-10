@@ -1,4 +1,4 @@
-package com.morkath.contacts.ui.contact
+package com.example.myapplication.ui.contact
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
@@ -62,14 +62,14 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
-import com.morkath.contacts.ui.component.CustomSnackbar
-import com.morkath.contacts.ui.component.CustomSnackbarType
-import com.morkath.contacts.ui.theme.AvatarColors
-import com.morkath.contacts.ui.theme.ContactsTheme
-import com.morkath.contacts.util.IntentUtils
+import com.example.myapplication.ui.component.CustomSnackbar
+import com.example.myapplication.ui.component.CustomSnackbarType
+import com.example.myapplication.ui.theme.AvatarColors
+import com.example.myapplication.ui.theme.ContactsTheme
+import com.example.myapplication.util.IntentUtils
 import kotlinx.coroutines.launch
-import com.morkath.contacts.util.PhoneUtils
-import com.morkath.contacts.util.SmsUtils
+import com.example.myapplication.util.PhoneUtils
+import com.example.myapplication.util.SmsUtils
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

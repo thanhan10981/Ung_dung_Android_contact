@@ -1,4 +1,4 @@
-package com.morkath.contacts.util
+package com.example.myapplication.util
 
 import android.content.Intent
 import android.speech.RecognizerIntent

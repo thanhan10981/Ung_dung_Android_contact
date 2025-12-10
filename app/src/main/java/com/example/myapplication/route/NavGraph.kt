@@ -1,4 +1,4 @@
-package com.morkath.contacts.route
+package com.example.myapplication.route
 
 import android.content.Context
 import androidx.compose.runtime.Composable
@@ -6,12 +6,12 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import com.morkath.contacts.ui.contact.AddContactScreen
-import com.morkath.contacts.ui.contact.ContactDetailScreen
-import com.morkath.contacts.ui.contact.ContactListScreen
-import com.morkath.contacts.ui.contact.ContactViewModel
-import com.morkath.contacts.ui.contact.EditContactScreen
-import com.morkath.contacts.ui.contact.SearchContactScreen
+import com.example.myapplication.ui.contact.AddContactScreen
+import com.example.myapplication.ui.contact.ContactDetailScreen
+import com.example.myapplication.ui.contact.ContactListScreen
+import com.example.myapplication.ui.contact.ContactViewModel
+import com.example.myapplication.ui.contact.EditContactScreen
+import com.example.myapplication.ui.contact.SearchContactScreen
 
 @Composable
 fun NavGraph(navController: NavHostController) {

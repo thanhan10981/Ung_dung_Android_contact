@@ -1,9 +1,9 @@
-package com.morkath.contacts.data.local.database
+package com.example.myapplication.data.local.database
 
 import androidx.room.Database
 import androidx.room.RoomDatabase
-import com.morkath.contacts.data.local.database.dao.ContactDao
-import com.morkath.contacts.data.local.database.entity.ContactEntity
+import com.example.myapplication.data.local.database.dao.ContactDao
+import com.example.myapplication.data.local.database.entity.ContactEntity
 
 @Database(
     entities = [

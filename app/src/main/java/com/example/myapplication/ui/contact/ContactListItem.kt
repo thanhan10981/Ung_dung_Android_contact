@@ -1,4 +1,4 @@
-package com.morkath.contacts.ui.contact
+package com.example.myapplication.ui.contact
 
 import androidx.compose.foundation.background
 import androidx.compose.runtime.Composable
@@ -18,9 +18,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import coil.compose.AsyncImage
-import com.morkath.contacts.ui.theme.AvatarColors
-import com.morkath.contacts.domain.model.Contact
-import com.morkath.contacts.ui.theme.ContactsTheme
+import com.example.myapplication.ui.theme.AvatarColors
+import com.example.myapplication.domain.model.Contact
+import com.example.myapplication.ui.theme.ContactsTheme
 
 
 @Composable

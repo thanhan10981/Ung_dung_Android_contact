@@ -1,4 +1,4 @@
-package com.morkath.contacts.ui.component
+package com.example.myapplication.ui.component
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -16,7 +16,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.morkath.contacts.ui.theme.ContactsTheme
+import com.example.myapplication.ui.theme.ContactsTheme
 
 /**
  * Một enum để định nghĩa các loại thông báo khác nhau.

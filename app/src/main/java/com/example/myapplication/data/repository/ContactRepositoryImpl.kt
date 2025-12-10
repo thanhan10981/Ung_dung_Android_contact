@@ -1,13 +1,13 @@
-package com.morkath.contacts.data.repository
+package com.example.myapplication.data.repository
 
 import android.icu.util.Calendar
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import com.morkath.contacts.data.mapper.toDomain
-import com.morkath.contacts.data.mapper.toEntity
-import com.morkath.contacts.data.local.database.dao.ContactDao
-import com.morkath.contacts.domain.model.Contact
-import com.morkath.contacts.domain.repository.ContactRepository
+import com.example.myapplication.data.mapper.toDomain
+import com.example.myapplication.data.mapper.toEntity
+import com.example.myapplication.data.local.database.dao.ContactDao
+import com.example.myapplication.domain.model.Contact
+import com.example.myapplication.domain.repository.ContactRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOn

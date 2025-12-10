@@ -1,4 +1,4 @@
-package com.morkath.contacts.ui.contact
+package com.example.myapplication.ui.contact
 
 import android.Manifest
 import android.content.Intent
@@ -38,8 +38,8 @@ import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.core.content.ContextCompat
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import coil.compose.AsyncImage
-import com.morkath.contacts.ui.theme.ContactsTheme
-import com.morkath.contacts.domain.model.Contact
+import com.example.myapplication.ui.theme.ContactsTheme
+import com.example.myapplication.domain.model.Contact
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
